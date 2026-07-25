@@ -62,7 +62,26 @@
                     <TextBlock x:Name="MegoldottsagText" Text="0%" FontSize="12" FontWeight="Bold" Foreground="Black"/>
                 </StackPanel>
             </Border>
+        </Grid>
+        
+        <!--Nyitott hibajegyek-->
+        <Grid Grid.Row="2" Margin="24,10,24,24">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="200"/>
+            </Grid.ColumnDefinitions>
 
+            <Border Grid.Column="0" Background="White" CornerRadius="6" Padding="16" Margin="0,0,16,0">
+                <DockPanel>
+                    <TextBlock Text="Nyitott hibajegyek" DockPanel.Dock="Top" FontSize="16" FontWeight="Bold" Foreground="Black" Margin="0,0,0,10" />
+                    <ListBox x:Name="NyitottHibakListBox" BorderThickness="0"/>
+                </DockPanel>
+            </Border>
+
+            <StackPanel Grid.Column="1">
+                <Button x:Name="UjHibajegyButton" Background="DarkBlue" Foreground="White" Content="+ Új hibajegy" Margin="0,0,0,10" Click="UjHibajegyButton_Click"/>
+                <Button x:Name="OsszesHibajegyButton" Background="Black" Foreground="White" Content="Összes hibajegy" Margin="0,0,0,10" Click="OsszesHibajegyButton_Click"/>
+            </StackPanel>
         </Grid>
 
     </Grid>
