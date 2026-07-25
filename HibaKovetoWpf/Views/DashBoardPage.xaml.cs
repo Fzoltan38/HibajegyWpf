@@ -1,4 +1,5 @@
-﻿using System;
+﻿using HibaKovetoWpf.Services;
+using System;
 using System.Collections.Generic;
 using System.Text;
 using System.Windows;
@@ -21,6 +22,43 @@ namespace HibaKovetoWpf.Views
         public DashBoardPage()
         {
             InitializeComponent();
+            AdatokBeolvasasa();
+        }
+
+        public void AdatokBeolvasasa()
+        {
+            int osszes = 0;
+            int nyitott = 0;
+            int megoldva = 0;
+
+            NyitottHibakListBox.Items.Clear();
+
+            foreach (var hibajegy in HibaTar.Hibajegyek)
+            {
+                osszes++;
+                if(hibajegy.Megoldva == true)
+                {
+                    megoldva++;
+                }
+                else
+                {
+                    nyitott++;
+                    NyitottHibakListBox.Items.Add(hibajegy);
+                }
+            }
+
+            OsszesText.Text = osszes.ToString();
+            NyitottText.Text = nyitott.ToString();
+            MegoldvaText.Text = megoldva.ToString();
+
+            int szazlek = 0;
+            if (osszes > 0)
+            {
+                szazlek = (megoldva * 100) / osszes;
+            }
+
+            MegoldottsagBar.Value = szazlek;
+            MegoldottsagText.Text = szazlek + "%";
         }
 
         private void UjHibajegyButton_Click(object sender, RoutedEventArgs e)
