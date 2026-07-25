@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HibaKovetoWpf")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb62a2f3fc35ed4f6d9ad01511d5df9108ebca69")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ffaf509a0c5a16bd3b6bea429bfe09e9d872a6f")]
 [assembly: System.Reflection.AssemblyProductAttribute("HibaKovetoWpf")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HibaKovetoWpf")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

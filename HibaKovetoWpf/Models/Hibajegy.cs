@@ -13,5 +13,13 @@ namespace HibaKovetoWpf.Models
         public bool Megoldva { get; set; }
         public bool SurgosBeavatkozas { get; set; }
         public DateTime? Bejelentve { get; set; }
+
+        public override string ToString()
+        {
+            string status = Megoldva ? "[Megoldva]" : "[Nyitott]";
+            string surgos = SurgosBeavatkozas ? "!" : "";
+
+            return $"{status} {Cim} - {Komponens} / {Sulyossag}{surgos}";
+        }
     }
 }
